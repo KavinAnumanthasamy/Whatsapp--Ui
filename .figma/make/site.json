@@ -1,0 +1,10 @@
+{
+  "description": "A familiar messaging interface for chatting with contacts, sharing updates, and staying connected through a simple, streamlined experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
